@@ -1,0 +1,15 @@
+{
+  "name": "ai-airline-customer-service-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Disruption-aware travel support and rebooking",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "node --watch src/app.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
